@@ -1,0 +1,32 @@
+# Build output
+bin/
+obj/
+out/
+dist/
+artifacts/
+
+# Local game and BepInEx copies
+BepInEx/
+Ultimate Chicken Horse/
+Game/
+GameRoot/
+Managed/
+DoorstopLibs/
+interop/
+References/
+
+# Logs and runtime output
+*.log
+LogOutput.log
+
+# IDE and editor state
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
